@@ -14,3 +14,4 @@ Als je vragen hebt, mail dan naar: help@mprog.nl
 - C programmeren: [het boek van Zed Shaw](http://c.learncodethehardway.org/book/)
 - Een casus van [programmeertheorie](http://heuristieken.nl/)
 - Programmeren voor de Oculus Rift
+- Een (functionele) taal uit [Seven Languages in Seven Weeks](https://pragprog.com/book/btlang/seven-languages-in-seven-weeks)
