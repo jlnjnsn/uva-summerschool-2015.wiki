@@ -3,7 +3,6 @@
 ### Deelnemers
 
 - Julian
-- Gracia
 
 ### Omschrijving
 
