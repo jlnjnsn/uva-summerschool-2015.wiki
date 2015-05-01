@@ -4,4 +4,6 @@ Ieder project heeft zijn eigen pagina waarop alle informatie van het project te 
 
 Je kan ook zelf een nieuw project voorstellen door een pagina in de wiki aan te maken. Deze pagina mag je geheel zelf inrichten, zolang de pagina maar begint met een lijst van de deelnemers en een korte omschrijving van het project (zie bijvoorbeeld de [Haskell](https://github.com/jlnjnsn/uva-summerschool-2015/wiki/Haskell) pagina). De pagina's worden opgemaakt in [Markdown](http://daringfireball.net/projects/markdown/syntax).
 
+Staat er nog geen project tussen dat je leuk vindt,zet dan je naam op de [Lone Ranger](https://github.com/jlnjnsn/uva-summerschool-2015/wiki/Lone-Rangers) pagina.
+
 Als je vragen hebt, mail dan naar: help@mprog.nl
