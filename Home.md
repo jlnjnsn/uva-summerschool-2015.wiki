@@ -6,4 +6,6 @@ Je kan ook zelf een nieuw project voorstellen door een pagina in de wiki aan te 
 
 Staat er nog geen project tussen dat je leuk vindt, zet dan je naam op de [Lone Ranger](https://github.com/jlnjnsn/uva-summerschool-2015/wiki/Lone-Rangers) pagina.
 
+De studenten die [programmeertheorie](http://heuristieken.nl/wiki/index.php?title=Heuristieken) hebben gevolgd kunnen ook hun project voortzetten in deze week! Maak dan wel even een wikipagina aan zodat de rest ook ziet waar jullie mee bezig zijn.
+
 Als je vragen hebt, mail dan naar: help@mprog.nl
