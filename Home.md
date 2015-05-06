@@ -14,6 +14,6 @@ Als je vragen hebt, mail dan naar: help@mprog.nl
 - C programmeren: [het boek van Zed Shaw](http://c.learncodethehardway.org/book/)
 - Programmeren voor een Raspberry Pi
 - Een casus van [programmeertheorie](http://heuristieken.nl/)
-- Programmeren voor de Oculus Rift
+- Programmeren voor de [Oculus Rift](http://www.theverge.com/a/virtual-reality/intro)
 - Een (functionele) taal uit [Seven Languages in Seven Weeks](https://pragprog.com/book/btlang/seven-languages-in-seven-weeks)
 - Een cursus van [Lynda.com](http://www.lynda.com)
