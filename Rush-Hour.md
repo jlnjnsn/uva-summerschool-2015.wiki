@@ -4,4 +4,6 @@ As I had to present my findings, I build a simple interactive [Javascript Rush H
 
 During this summerschool I want to rewrite my solver to Javascript, and explore the possibilities of the game of Rush Hour in a browser backed by a complete database and a lightning fast solver.
 
+![](http://www.thegameaisle.com/wp-content/uploads/2010/01/rush_hour.jpg)
+
  
