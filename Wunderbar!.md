@@ -3,3 +3,4 @@ We hebben een een heleboel leuke setjes met licht-, geluid-, en andere sensoren.
 Heb je hier wel zin in, voeg je naam dan toe aan deze lijst:
 
 - Martijn Stegeman
+- Julian
