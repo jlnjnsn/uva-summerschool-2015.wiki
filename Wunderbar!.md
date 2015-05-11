@@ -4,3 +4,5 @@ Heb je hier wel zin in, voeg je naam dan toe aan deze lijst:
 
 - Martijn Stegeman
 - Julian Jansen
+
+![](http://images.gizmag.com/hero/wunderbar.jpeg)
