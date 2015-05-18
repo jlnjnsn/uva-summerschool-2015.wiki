@@ -8,6 +8,8 @@ Staat er nog geen project tussen dat je leuk vindt, zet dan je naam op de [Lone 
 
 De studenten die [programmeertheorie](http://heuristieken.nl/) hebben gevolgd kunnen ook hun project voortzetten in deze week! Maak dan wel even een wikipagina aan zodat de rest ook ziet waar jullie mee bezig zijn.
 
+Ook kan je één **side-projecten erbij** doen zoals een dagje programmeren met de [Wunderbars](https://github.com/jlnjnsn/uva-summerschool-2015/wiki/Wunderbar!) of met ons mee doen met het [leren gitaar spelen](https://github.com/jlnjnsn/uva-summerschool-2015/wiki/Learn-the-Guitar)!
+
 Als je vragen hebt, mail dan naar: help@mprog.nl
 
 **Ideeën** 
