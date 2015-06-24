@@ -4,6 +4,7 @@
 
 - Julian
 - Gracia
+- Daniël
 
 ### Omschrijving
 
