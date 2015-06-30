@@ -3,6 +3,7 @@
 * Jaco ter Hoeve
 * Maartje ter Hoeve
 * Tom Veeken
+* Teun Zwart
 
 # Description
 ![](https://upload.wikimedia.org/wikipedia/commons/3/38/Hex-board-11x11-%282%29.jpg)
