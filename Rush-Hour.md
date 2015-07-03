@@ -1,6 +1,7 @@
 ### Participants
 
 * Jelle
+* Richard Santing (I hope I do not intrude in anything by joining without asking, as I do not know the right procedure to do so. Please contact me at r.l.santing@gmail.com if I can join.)
 
 
 ### Description
