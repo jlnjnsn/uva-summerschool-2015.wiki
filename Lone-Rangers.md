@@ -4,3 +4,4 @@ The Lone Ranger was named so because the character is the only survivor of a gro
 ## Deelnemers zonder project
 
 - Caitlin Schäffers
+- Michiel Boekhoff
